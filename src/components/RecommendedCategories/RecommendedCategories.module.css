@@ -1,0 +1,150 @@
+.section {
+    max-width: 1200px;
+    margin: 32px auto 64px;
+    padding: 32px;
+    border-radius: 32px;
+    background: #fff;
+    box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.05);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.title {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 1.53333;
+    color: black;
+}
+
+.viewAll {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    width: 156px;
+    height: 39px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.33333;
+    color: black;
+}
+
+
+.list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.item {
+    min-width: 0;
+}
+
+.card {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border-radius: 24px;
+    text-decoration: none;
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.3);
+}
+
+.image {
+    display: block;
+    width: 100%;
+    height: 272px;
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg,
+            rgba(0, 0, 0, 0) 40%,
+            rgba(0, 0, 0, 0.65) 100%);
+}
+
+.label {
+    position: absolute;
+    left: 16px;
+    bottom: 9px;
+    z-index: 1;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    font-weight: 800;
+    font-size: 24px;
+    line-height: 1.33333;
+    color: #fff;
+}
+
+@media screen and (max-width: 1270px) {
+    .section {
+        margin: 32px 32px 0;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .section {
+        margin-top: 32px;
+        padding: 16px;
+        border-radius: 24px;
+    }
+
+    .header {
+        flex-wrap: wrap;
+        margin-bottom: 14px;
+    }
+
+    .title {
+        font-size: 22px;
+    }
+
+    .list {
+        grid-template-columns: 1fr;
+    }
+
+    .image {
+        height: 180px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .section {
+        margin-top: 24px;
+        padding: 14px;
+        border-radius: 20px;
+    }
+
+    .title {
+        font-size: 20px;
+    }
+
+    .viewAll {
+        width: 100%;
+    }
+
+    .card {
+        border-radius: 18px;
+    }
+
+    .image {
+        height: 150px;
+    }
+
+    .label {
+        font-size: 15px;
+    }
+}

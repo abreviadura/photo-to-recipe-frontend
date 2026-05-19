@@ -1,0 +1,57 @@
+.wrap {
+    min-height: 42vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+.card {
+    width: min(320px, 100%);
+    padding: 24px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.82);
+    box-shadow: var(--shadow-card);
+}
+
+.lineLg,
+.lineMd,
+.dot {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(90deg, #f4e8dc 0%, #fbf5ef 50%, #f4e8dc 100%);
+    background-size: 200% 100%;
+    animation: shimmer 1.3s ease-in-out infinite;
+}
+
+.lineLg {
+    width: 72%;
+    height: 18px;
+    border-radius: 10px;
+    margin: 0 auto 12px;
+}
+
+.lineMd {
+    width: 48%;
+    height: 14px;
+    border-radius: 10px;
+    margin: 0 auto 18px;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 999px;
+}
+
+@keyframes shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}

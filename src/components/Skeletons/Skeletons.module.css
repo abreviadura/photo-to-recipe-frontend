@@ -1,0 +1,413 @@
+.skeleton {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(90deg, #f4e8dc 0%, #fbf5ef 50%, #f4e8dc 100%);
+    background-size: 200% 100%;
+    animation: shimmer 1.3s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+.featuredWrap {
+    max-width: var(--container-width);
+    margin: 40px auto 0;
+    padding: 0 16px;
+}
+
+.featuredCard {
+    padding: 32px;
+    border-radius: 32px;
+    background: rgba(255, 255, 255, 0.82);
+    box-shadow: var(--shadow-card);
+}
+
+.heading {
+    width: 240px;
+    height: 34px;
+    margin: 0 auto 12px;
+    border-radius: 12px;
+}
+
+.subheading {
+    width: 180px;
+    height: 18px;
+    margin: 0 auto 28px;
+    border-radius: 999px;
+}
+
+.featuredInner {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 26px;
+    padding: 14px;
+    border-radius: 26px;
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow: inset 0 0 0 1px rgba(72, 43, 21, 0.06);
+}
+
+.featuredImage,
+.listImage,
+.profileThumb,
+.detailsImage {
+    border-radius: 22px;
+}
+
+.featuredImage {
+    min-height: 240px;
+}
+
+.featuredContent,
+.listContent {
+    min-width: 0;
+    padding: 10px 0;
+}
+
+.titleWide {
+    width: 68%;
+    height: 34px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+}
+
+.textLine,
+.textLineShort,
+.listTitle,
+.profileTitle,
+.profileSlug,
+.detailsTitle,
+.detailsText,
+.detailsTextShort,
+.cardHeading,
+.ingredientLine {
+    border-radius: 10px;
+}
+
+.textLine {
+    width: 100%;
+    height: 16px;
+    margin-bottom: 10px;
+}
+
+.textLineShort {
+    width: 74%;
+    height: 16px;
+}
+
+.featuredFooter,
+.listFooter,
+.profileActions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.pill,
+.smallPill {
+    border-radius: 999px;
+}
+
+.pill {
+    width: 120px;
+    height: 42px;
+}
+
+.button,
+.smallButton {
+    border-radius: 999px;
+}
+
+.button {
+    width: 120px;
+    height: 46px;
+}
+
+.listSection {
+    max-width: var(--container-width);
+    margin: 40px auto;
+    padding: 28px 32px;
+    border-radius: 32px;
+    background: rgba(255, 255, 255, 0.82);
+    box-shadow: var(--shadow-card);
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.listItem {
+    display: grid;
+    grid-template-columns: 175px minmax(0, 1fr);
+    gap: 24px;
+    align-items: center;
+    min-height: 175px;
+    padding-right: 16px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: inset 0 0 0 1px rgba(72, 43, 21, 0.08);
+}
+
+.listImage {
+    width: 175px;
+    height: 175px;
+    border-radius: 24px 0 0 24px;
+}
+
+.listTitle {
+    width: 48%;
+    height: 26px;
+    margin-bottom: 18px;
+}
+
+.smallPill {
+    width: 94px;
+    height: 32px;
+}
+
+.smallButton {
+    width: 110px;
+    height: 40px;
+}
+
+.detailsMain {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    margin-top: 36px;
+    padding: 0 20px;
+}
+
+.detailsHero {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 8px 32px 0;
+}
+
+.detailsImage {
+    width: min(320px, 100%);
+    aspect-ratio: 1;
+    margin: 0 auto 24px;
+    border-radius: 50%;
+}
+
+.detailsTitle {
+    width: 340px;
+    height: 40px;
+    margin: 0 auto 16px;
+}
+
+.detailsText {
+    max-width: 720px;
+    height: 16px;
+    margin: 0 auto 10px;
+}
+
+.detailsTextShort {
+    width: min(520px, 84%);
+    height: 16px;
+    margin: 0 auto;
+}
+
+.detailsGrid {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 320px minmax(0, 1fr);
+    gap: 24px;
+}
+
+.ingredientsCard,
+.stepsCard {
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: var(--shadow-card);
+}
+
+.ingredientsCard {
+    padding: 24px 22px;
+}
+
+.cardHeading {
+    width: 110px;
+    height: 22px;
+    margin-bottom: 18px;
+}
+
+.ingredientsList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.ingredientLine {
+    width: 100%;
+    height: 14px;
+}
+
+.stepsCard {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.stepRow {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 14px;
+    align-items: start;
+}
+
+.stepBadge {
+    width: 40px;
+    height: 40px;
+    border-radius: 14px;
+}
+
+.stepTextWrap {
+    padding-top: 8px;
+}
+
+.profileList {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.profileCard {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 20px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.88);
+    box-shadow: var(--shadow-card);
+}
+
+.profileMain {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.profileThumb {
+    width: 104px;
+    height: 104px;
+    flex-shrink: 0;
+    border-radius: 18px;
+}
+
+.profileText {
+    min-width: 0;
+    flex: 1;
+}
+
+.profileTitle {
+    width: 46%;
+    height: 24px;
+    margin-bottom: 10px;
+}
+
+.profileSlug {
+    width: 36%;
+    height: 14px;
+    margin-bottom: 12px;
+}
+
+@media (min-width: 720px) {
+    .profileCard {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .featuredInner,
+    .detailsGrid,
+    .listItem {
+        grid-template-columns: 1fr;
+    }
+
+    .listItem {
+        padding: 0 0 16px;
+        gap: 16px;
+    }
+
+    .listImage {
+        width: 100%;
+        border-radius: 24px 24px 0 0;
+    }
+
+    .featuredImage,
+    .listImage {
+        min-height: 220px;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .featuredWrap,
+    .detailsMain {
+        padding: 0 12px;
+    }
+
+    .featuredCard,
+    .listSection,
+    .ingredientsCard,
+    .stepsCard,
+    .profileCard {
+        padding: 18px;
+        border-radius: 22px;
+    }
+
+    .listSection {
+        margin: 24px 12px;
+        padding: 18px;
+    }
+
+    .detailsHero {
+        padding: 0;
+    }
+
+    .detailsImage {
+        width: min(240px, 100%);
+    }
+
+    .detailsTitle {
+        width: 70%;
+        height: 32px;
+    }
+
+    .stepRow {
+        grid-template-columns: 34px minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .stepBadge {
+        width: 34px;
+        height: 34px;
+        border-radius: 12px;
+    }
+
+    .profileThumb {
+        width: 86px;
+        height: 86px;
+    }
+
+    .profileActions,
+    .featuredFooter,
+    .listFooter {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+}

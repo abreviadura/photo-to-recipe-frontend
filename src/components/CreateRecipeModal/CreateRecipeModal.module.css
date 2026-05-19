@@ -1,0 +1,123 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1200;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    background: rgba(32, 19, 11, 0.42);
+    backdrop-filter: blur(10px);
+}
+
+.modal {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    padding: 28px;
+    border-radius: 28px;
+    background: linear-gradient(180deg, #ffffff, #fff8f2);
+    box-shadow: 0 24px 50px rgba(38, 21, 9, 0.18);
+}
+
+.closeBtn {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.05);
+    color: #444;
+    cursor: pointer;
+    padding: 0;
+}
+
+.closeBtn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.title {
+    margin: 0 0 10px;
+    text-align: center;
+    font-weight: 800;
+    font-size: 1.7rem;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+}
+
+.hint {
+    margin: 0 0 18px;
+    text-align: center;
+    font-size: 0.95rem;
+    line-height: 1.65;
+    color: var(--color-muted);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+}
+
+.uploadBox {
+    min-height: 220px;
+    padding: 18px;
+    border: 1.5px dashed rgba(202, 107, 47, 0.55);
+    border-radius: 22px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, #fff7ef, #fff1e6);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.uploadBox:hover {
+    transform: translateY(-1px);
+    border-color: rgba(202, 107, 47, 0.85);
+}
+
+.fileInput {
+    display: none;
+}
+
+.uploadContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    color: var(--color-accent-strong);
+    text-align: center;
+}
+
+.fileName {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+    word-break: break-word;
+}
+
+.submitBtn {
+    min-height: 48px;
+    border: none;
+    border-radius: 999px;
+    padding: 0 24px;
+    background: linear-gradient(135deg, #e98b45 0%, #d4633b 100%);
+    font-weight: 700;
+    font-size: 0.98rem;
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 16px 26px rgba(212, 99, 59, 0.24);
+}
+
+.submitBtn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}

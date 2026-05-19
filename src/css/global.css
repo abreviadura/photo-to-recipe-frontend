@@ -1,0 +1,72 @@
+:root {
+    --font-sans: "Roboto", "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    --color-text: #1f1f1f;
+    --color-muted: #6d655d;
+    --color-border: rgba(70, 46, 25, 0.12);
+    --color-surface: rgba(255, 255, 255, 0.86);
+    --color-surface-strong: #ffffff;
+    --color-accent: #ca6b2f;
+    --color-accent-strong: #a84c1f;
+    --color-accent-soft: #fff1e7;
+    --shadow-soft: 0 18px 40px rgba(64, 37, 16, 0.08);
+    --shadow-card: 0 14px 32px rgba(61, 35, 16, 0.09);
+    --radius-xl: 28px;
+    --radius-lg: 22px;
+    --radius-md: 16px;
+    --container-width: 1200px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    background:
+        radial-gradient(circle at top left, rgba(252, 211, 149, 0.33), transparent 30%),
+        radial-gradient(circle at top right, rgba(255, 169, 120, 0.24), transparent 25%),
+        linear-gradient(180deg, #fffaf5 0%, #fff4ea 52%, #fffaf7 100%);
+    background-attachment: fixed;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+a {
+    color: inherit;
+}
+
+::selection {
+    color: #fff;
+    background: rgba(202, 107, 47, 0.85);
+}
+
+body.ReactModal__Body--open {
+    overflow: hidden;
+}
